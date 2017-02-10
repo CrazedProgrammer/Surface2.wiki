@@ -10,4 +10,4 @@ Source position
 - **swidth, sheight** (int)  
 Source size  
   
-Draws a surface on the target surface.
+Draws another surface on the surface.
