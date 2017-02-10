@@ -3,12 +3,15 @@ Welcome to the Surface 2 wiki!
 Here you will find the documentation for all functions.  
   
 ##Using Surface 2  
+####dofile (recommended)
 To use this in your program, the main way is to load the library using dofile:  
 `local surface = dofile("/path/to/surface")`  
   
+####inline
 You can also copy + paste the library to the top of your program,  
 which will then have the same purpose as the above method.  
   
+####carl
 If you're using [carl](https://github.com/CrazedProgrammer/carl) to build your program, you can do  
 `--#require /path/to/surface`  
 Though note that the real file name has to end with a .lua, since carl expects source files to end with .lua.  
