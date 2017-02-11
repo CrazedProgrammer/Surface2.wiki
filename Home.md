@@ -3,7 +3,7 @@ Welcome to the Surface 2 wiki!
 Here you will find the documentation for all functions.  
   
 ##Using Surface 2  
-[Pastebin Download](pastebin.com/UxweEuqf)
+[Pastebin Download](http://pastebin.com/UxweEuqf)
 ####dofile (recommended)
 To use this in your program, the main way is to load the library using dofile:  
 `local surface = dofile("/path/to/surface")`  
