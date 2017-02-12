@@ -1,4 +1,4 @@
-##surf:drawText(x, y, str, font[, b, t, c])
+##surf:drawText(str, font, x, y[, b, t, c])
 - **x, y** (int)  
 Starting position  
 - **str** (string)  
