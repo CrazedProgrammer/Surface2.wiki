@@ -28,4 +28,4 @@ Fonts start at ASCII value 32, which is the space character.
 Characters are separated by dots at the bottom line of the image.  
   
 Here's an [example](https://raw.githubusercontent.com/CrazedProgrammer/Surface2/master/examples/font.bmp):  
-![](http://i.imgur.com/yXDersu.png)
+![](http://i.imgur.com/WIha444.png)
