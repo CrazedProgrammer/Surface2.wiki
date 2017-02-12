@@ -19,6 +19,6 @@ If you're using [carl](https://github.com/CrazedProgrammer/carl) to build your p
 Though note that the real file name has to end with a .lua, since carl expects source files to end with .lua.  
   
 ##Building Surface 2  
-This API is built with [carl](https://github.com/CrazedProgrammer/carl).  
+If you want to build Surface 2 yourself, you need to build it with [carl](https://github.com/CrazedProgrammer/carl).  
 To build Surface 2, you `cd` to the directory and simply do `carl build`.  
 The output file will be located at `/path/to/Surface2/target/surface`.  
