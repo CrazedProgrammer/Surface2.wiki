@@ -2,6 +2,10 @@ Welcome to the Surface 2 wiki!
   
 Here you will find the documentation for all functions.  
   
+##Getting started  
+You can check out the well-documented [examples](https://github.com/CrazedProgrammer/Surface2/tree/master/examples) to learn Surface 2.  
+It is also highly recommended you check out the [Concepts](https://github.com/CrazedProgrammer/Surface2/wiki/Concepts) page, which explains how things are represented.  
+  
 ##Using Surface 2  
 [Pastebin Download](http://pastebin.com/UxweEuqf)
 ####dofile (recommended)
