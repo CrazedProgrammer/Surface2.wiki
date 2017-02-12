@@ -19,4 +19,13 @@ You can overwrite all layers, no matter if a part of the colour contains `nil`, 
 ###Palettes  
 Palettes are represented as lookup tables with 24-bit RGB hex colours in string form as values.  
 For example, the ComputerCraft palette contains `[8]="99B2F2"`, which is light blue.  
-When you convert a surface from palette form (b, t, c) to RGB (r = b, g = t, b = c) and back, it only uses the background colour layer (b).
+When you convert a surface from palette form (b, t, c) to RGB (r = b, g = t, b = c) and back, it only uses the background colour layer (b).  
+  
+###Fonts  
+Surface 2 supports pixel font drawing, but it has its own format.  
+You can load fonts from surfaces without any metadata, because the image itself contains everything.  
+Fonts start at ASCII value 32, which is the space character.  
+Characters are separated by dots at the bottom line of the image.  
+  
+Here's an [example](https://raw.githubusercontent.com/CrazedProgrammer/Surface2/master/examples/font.bmp):  
+![](http://i.imgur.com/yXDersu.png)
