@@ -1,10 +1,10 @@
 ##surf:drawText(str, font, x, y[, b, t, c])
-- **x, y** (int)  
-Starting position  
 - **str** (string)  
 Drawing text  
 - **font** (font)  
 Text font  
+- **x, y** (int)  
+Starting position  
 - **b, t, c** (colour)  
 Drawing colour  
   
