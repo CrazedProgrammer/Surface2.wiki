@@ -20,6 +20,7 @@ You can overwrite all layers, no matter if a part of the colour contains `nil`, 
 Palettes are represented as lookup tables with 24-bit RGB hex colours in string form as values.  
 For example, the ComputerCraft palette contains `[8]="99B2F2"`, which is light blue.  
 When you convert a surface from palette form (b, t, c) to RGB (r = b, g = t, b = c) and back, it only uses the background colour layer (b).  
+Surface 2 contains 2 built-in palettes: `surface.palette.cc` and `surface.palette.riko4`.  
   
 ###Fonts  
 Surface 2 supports pixel font drawing, but it has its own format.  
