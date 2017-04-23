@@ -1,4 +1,4 @@
-##surface.getTextSize(str, font)  
+## surface.getTextSize(str, font)  
 - **str** (string)  
 Drawing text  
 - **font** (font)  
