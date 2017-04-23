@@ -1,4 +1,4 @@
-##surf:drawString(str, x, y[, b, t])
+## surf:drawString(str, x, y[, b, t])
 - **str** (string)  
 Drawing text  
 - **x, y** (int)  
