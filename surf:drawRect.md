@@ -1,4 +1,4 @@
-##surf:drawRect(x, y, width, height[, b, t, c])
+## surf:drawRect(x, y, width, height[, b, t, c])
 - **x, y** (int)  
 Rectangle position  
 - **width, height** (int)  
