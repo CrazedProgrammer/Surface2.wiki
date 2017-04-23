@@ -1,4 +1,4 @@
-##surf:drawLine(x1, y1, x2, y2[, b, t, c])
+## surf:drawLine(x1, y1, x2, y2[, b, t, c])
 - **x1, y1** (int)  
 Start position  
 - **x2, y2** (int)  
