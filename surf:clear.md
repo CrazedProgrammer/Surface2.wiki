@@ -1,4 +1,4 @@
-##surf:clear([b, t, c])
+## surf:clear([b, t, c])
 - **b, t, c** (colour)  
 Fill colour  
   
