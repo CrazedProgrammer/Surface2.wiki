@@ -1,4 +1,4 @@
-##surf:toRGB(palette)  
+## surf:toRGB(palette)  
 - **palette** (palette)  
 Colour palette  
   
