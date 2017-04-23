@@ -1,4 +1,4 @@
-##surf:output([output, x, y, sx, sy, swidth, sheight])
+## surf:output([output, x, y, sx, sy, swidth, sheight])
 - **output** (object)  
 Native output object
 - **x, y** (int)  
