@@ -1,4 +1,4 @@
-##surf:toPalette(palette[, dither])  
+## surf:toPalette(palette[, dither])  
 - **palette** (palette)  
 Colour palette  
 - **dither** (bool)  
