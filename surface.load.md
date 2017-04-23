@@ -1,4 +1,4 @@
-##surface.load(strpath[, isstr])
+## surface.load(strpath[, isstr])
 - **strpath** (string)  
 The file path of the image, or the image data 
 - **isstr** (bool)  
