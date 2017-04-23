@@ -1,4 +1,4 @@
-##surf:pop()
+## surf:pop()
   
 Pops the latest stencil from the stencil stack.  
 Errors if there is no stencil to pop.  
