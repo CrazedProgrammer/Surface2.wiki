@@ -1,4 +1,4 @@
-##surf:drawEllipse(x, y, width, height[, b, t, c])
+## surf:drawEllipse(x, y, width, height[, b, t, c])
 - **x, y** (int)  
 Ellipse left-top position  
 - **width, height** (int)  
