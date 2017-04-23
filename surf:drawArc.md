@@ -1,4 +1,4 @@
-##surf:drawArc(x, y, width, height, fromangle, toangle[, b, t, c])
+## surf:drawArc(x, y, width, height, fromangle, toangle[, b, t, c])
 - **x, y** (int)  
 Ellipse position  
 - **width, height** (int)  
