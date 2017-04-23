@@ -1,4 +1,4 @@
-##surf:drawSurfacesInterlaced(surfs, x, y[, step])  
+## surf:drawSurfacesInterlaced(surfs, x, y[, step])  
 - **surfs** ({surface})  
 Table of surfaces
 - **x, y** (int)  
