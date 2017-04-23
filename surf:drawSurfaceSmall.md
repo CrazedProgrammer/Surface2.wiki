@@ -1,4 +1,4 @@
-##surf:drawSurfaceSmall(surf2, x, y)
+## surf:drawSurfaceSmall(surf2, x, y)
 - **surf2** (surface)  
 Source surface
 - **x, y** (int)  
