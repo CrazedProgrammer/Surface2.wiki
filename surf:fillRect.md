@@ -1,4 +1,4 @@
-##surf:fillRect(x, y, width, height[, b, t, c])
+## surf:fillRect(x, y, width, height[, b, t, c])
 - **x, y** (int)  
 Rectangle position  
 - **width, height** (int)  
