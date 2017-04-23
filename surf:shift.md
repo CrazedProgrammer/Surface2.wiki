@@ -1,4 +1,4 @@
-##surf:shift(x, y[, b, t, c])
+## surf:shift(x, y[, b, t, c])
 - **x, y** (int)  
 Shift amount  
 - **b, t, c** (colour)  
