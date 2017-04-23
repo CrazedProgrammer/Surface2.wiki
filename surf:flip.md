@@ -1,4 +1,4 @@
-##surf:flip(horizontal, vertical)
+## surf:flip(horizontal, vertical)
 - **horizontal** (bool)  
 Horizontal flip  
 - **vertical** (bool)  
