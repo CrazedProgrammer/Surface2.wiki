@@ -1,4 +1,4 @@
-##surface.create(width, height[, b, t, c])
+## surface.create(width, height[, b, t, c])
 - **width, height** (int)  
 Size of the surface
 - **b, t, c** (colour)  
